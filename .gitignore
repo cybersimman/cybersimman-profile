@@ -1,0 +1,8 @@
+node_modules/
+dist/
+Images profile site/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
